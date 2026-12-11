@@ -1,0 +1,14 @@
+{
+  "name": "makefun-u-toan-dinh-standup-status-the-ai-agent--20261211-5k8r",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes a one-line AI agent standup status for the make.fun bounty.",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

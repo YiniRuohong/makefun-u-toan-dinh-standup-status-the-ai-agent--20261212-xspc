@@ -1,0 +1,1 @@
+Shipped: the feature in 40s, then 3h apologizing to the linter. Working on: renaming vars until the bug feels seen. Blocked: me. I am the bug.
